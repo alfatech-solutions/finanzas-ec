@@ -1,0 +1,32 @@
+{
+  "actualizado": "2026-12-02",
+  "aviso": "Catálogo informativo y curado. Las tasas cambian: verifica condiciones vigentes con cada entidad antes de contratar. No constituye asesoría financiera.",
+  "productos": [
+    { "id": "biess-quiro", "entidad": "BIESS", "tipoEntidad": "Banco público de seguridad social", "tipo": "quirografario", "nombre": "Préstamo quirografario", "tasa": 0.065, "tasaTexto": "6,50% (1–6 meses) a 12,99% (49–60 meses)", "plazo": "Hasta 60 meses", "cobertura": ["nacional"], "regulador": "Superintendencia de Bancos", "url": "https://www.biess.fin.ec", "requisitos": "Afiliado activo con 12+ aportes, fondos de reserva/cesantía disponibles, sin mora", "ventajas": "Tope 2026: USD 38.560. Se descuenta por rol de pagos." },
+
+    { "id": "bloja-ahorro", "entidad": "Banco de Loja", "tipoEntidad": "Banco privado", "tipo": "ahorro", "nombre": "Cuenta de ahorros", "tasa": null, "cobertura": ["Loja", "Zamora Chinchipe", "El Oro"], "regulador": "Superintendencia de Bancos", "url": "https://www.bancodeloja.fin.ec", "ventajas": "Banco regional con red amplia en Loja" },
+    { "id": "bloja-plazo", "entidad": "Banco de Loja", "tipoEntidad": "Banco privado", "tipo": "plazo_fijo", "nombre": "Depósito a plazo fijo", "tasa": null, "plazo": "30 a 360+ días", "cobertura": ["Loja", "Zamora Chinchipe", "El Oro"], "regulador": "Superintendencia de Bancos", "url": "https://www.bancodeloja.fin.ec" },
+
+    { "id": "jep-ahorro", "entidad": "Cooperativa JEP", "tipoEntidad": "Cooperativa segmento 1", "tipo": "ahorro", "nombre": "Cuenta de ahorros", "tasa": null, "cobertura": ["Azuay", "Loja", "Cañar", "El Oro", "Guayas", "Pichincha", "Morona Santiago", "Zamora Chinchipe"], "regulador": "SEPS", "url": "https://www.coopjep.fin.ec" },
+    { "id": "jep-plazo", "entidad": "Cooperativa JEP", "tipoEntidad": "Cooperativa segmento 1", "tipo": "plazo_fijo", "nombre": "Depósito a plazo fijo", "tasa": null, "plazo": "31 a 360+ días", "cobertura": ["Azuay", "Loja", "Cañar", "El Oro", "Guayas", "Pichincha", "Morona Santiago", "Zamora Chinchipe"], "regulador": "SEPS", "url": "https://www.coopjep.fin.ec", "ventajas": "Las cooperativas suelen pagar tasas pasivas más altas que la banca" },
+
+    { "id": "cacpe-loja-plazo", "entidad": "CACPE Loja", "tipoEntidad": "Cooperativa", "tipo": "plazo_fijo", "nombre": "Depósito a plazo fijo", "tasa": null, "cobertura": ["Loja", "Zamora Chinchipe"], "regulador": "SEPS" },
+    { "id": "pjl-plazo", "entidad": "Cooperativa Padre Julián Lorente", "tipoEntidad": "Cooperativa", "tipo": "plazo_fijo", "nombre": "Depósito a plazo fijo", "tasa": null, "cobertura": ["Loja"], "regulador": "SEPS" },
+
+    { "id": "pichincha-ahorro", "entidad": "Banco Pichincha", "tipoEntidad": "Banco privado", "tipo": "ahorro", "nombre": "Cuenta de ahorros / Deuna", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Bancos", "url": "https://www.pichincha.com" },
+    { "id": "pichincha-plazo", "entidad": "Banco Pichincha", "tipoEntidad": "Banco privado", "tipo": "plazo_fijo", "nombre": "Depósito a plazo", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Bancos", "url": "https://www.pichincha.com" },
+    { "id": "guayaquil-ahorro", "entidad": "Banco Guayaquil", "tipoEntidad": "Banco privado", "tipo": "ahorro", "nombre": "Cuenta de ahorros", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Bancos", "url": "https://www.bancoguayaquil.com" },
+    { "id": "produbanco-plazo", "entidad": "Produbanco", "tipoEntidad": "Banco privado", "tipo": "plazo_fijo", "nombre": "Depósito a plazo", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Bancos", "url": "https://www.produbanco.com.ec" },
+    { "id": "austro-plazo", "entidad": "Banco del Austro", "tipoEntidad": "Banco privado", "tipo": "plazo_fijo", "nombre": "Depósito a plazo", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Bancos" },
+
+    { "id": "fondos-pichincha", "entidad": "Fondos Pichincha", "tipoEntidad": "Administradora de fondos", "tipo": "fondo_inversion", "nombre": "Fondos de inversión administrados", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Compañías, Valores y Seguros", "ventajas": "Liquidez según el fondo; rendimiento variable, no garantizado" },
+    { "id": "produfondos", "entidad": "Produfondos", "tipoEntidad": "Administradora de fondos", "tipo": "fondo_inversion", "nombre": "Fondos de inversión administrados", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Compañías, Valores y Seguros", "ventajas": "Rendimiento variable, no garantizado" },
+    { "id": "fiducia", "entidad": "Fiducia", "tipoEntidad": "Administradora de fondos", "tipo": "fondo_inversion", "nombre": "Fondos de inversión administrados", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Compañías, Valores y Seguros" },
+
+    { "id": "equinoccial-vida", "entidad": "Seguros Equinoccial", "tipoEntidad": "Aseguradora", "tipo": "seguro_vida", "nombre": "Seguro de vida", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Compañías, Valores y Seguros" },
+    { "id": "pichincha-seg-vida", "entidad": "Seguros del Pichincha", "tipoEntidad": "Aseguradora", "tipo": "seguro_vida", "nombre": "Seguro de vida", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Compañías, Valores y Seguros" },
+    { "id": "zurich-vida", "entidad": "Zurich Seguros Ecuador", "tipoEntidad": "Aseguradora", "tipo": "seguro_vida", "nombre": "Seguro de vida", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Compañías, Valores y Seguros" },
+    { "id": "equinoccial-salud", "entidad": "Seguros Equinoccial", "tipoEntidad": "Aseguradora", "tipo": "seguro_salud", "nombre": "Seguro de asistencia médica", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Compañías, Valores y Seguros", "ventajas": "Complementa la cobertura del IESS" },
+    { "id": "pichincha-seg-salud", "entidad": "Seguros del Pichincha", "tipoEntidad": "Aseguradora", "tipo": "seguro_salud", "nombre": "Seguro de salud", "tasa": null, "cobertura": ["nacional"], "regulador": "Superintendencia de Compañías, Valores y Seguros" }
+  ]
+}

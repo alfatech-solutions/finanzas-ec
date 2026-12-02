@@ -1,0 +1,16 @@
+{
+  "name": "Mis Finanzas EC",
+  "short_name": "Finanzas EC",
+  "description": "Tu CFO de bolsillo: gastos, SRI, IESS y proyecciones.",
+  "lang": "es-EC",
+  "start_url": "./#inicio",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f5",
+  "theme_color": "#0f7a55",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
